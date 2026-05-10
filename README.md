@@ -1,2 +1,1 @@
-# digicert
-Digital certification system
+# Digital certificate authority.
